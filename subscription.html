@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!--Custom css-->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style_sub.css">
+
+
+    <!-- SweetAlert2 CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <!-- Google Fonts -->
+       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap">
+
+
+
+</head>
+<body>
+    <!--PART1: Header, Navigation, Hamburger [Common]-->
+   <header class="shop-header-container">
+    <nav class="navbar navbar-expand-lg px-3" data-bs-theme="dark">
+      <!--a) LOGO Area-->
+      <a href="index.html" class="navbar-brand fw-bold
+                shop-logo"><img src="images/logo.png" alt="">
+        Magic Shop Cafe
+      </a>
+      <!--b) hamburger and cart page-->
+      <div class="d-flex align-items-center order-lg-last ms-auto">
+        <!--b1) Shopping Cart (always visible)-->
+        <a href="cart.html" class="btn me-2 me-lg-0 ms-lg-3 text-decoration-none
+                    position-relative shop-cart-outline">
+          <i class="bi bi-basket-fill"></i>
+          <span class="d-none d-sm-inline ms-1">Cart</span>
+          <span class="position-absolute top-0 start-100
+                    translate-middle badge rounded-pill bg-danger shop-cart-badge">
+            0
+          </span>
+        </a>
+        <!--b2) Hamburger Menu Toggle (mobile: visible)-->
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarLinks" aria-controls="navbarLinks" aria-expanded="false" aria-label="Open navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <!--c) Navigation Links (normal: direct) (mobile: Dropdown)-->
+      <div class="collapse navbar-collapse py-3 px-2 px-lg-0 py-lg-0" id="navbarLinks">
+        <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html" aria-current="page">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="equipments.html">Equipments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="event.html">Event</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="subscription.html">Subscription</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+    <!--PART2: MAIN AREA for specific page-->
+    <main class="sub-page">
+        <!--Subscription Banner-->
+        <section class="sub-page-header ">
+            <div class="container">
+                <p class="subtitle">
+                   <i class="bi bi-stars"></i> A RITUAL THAT COMES TO YOU
+                </p>
+                <h1>Your Coffee Ritual, Delivered</h1>
+                <p class="sub-intro">Freshly selected coffee on a rhythm that feels like yours.
+                     Choose a plan, make it personal and enjoy one less thing to remember.</p>
+            </div>
+
+        </section>
+
+        <!--Pricing Section-->
+        <div class="py-5" id="shopPricePlans">
+           <section class="sub-plan-section">
+            <div class="container">
+                 <!--Plan Choose-->
+            <div class="text-center mb-5 shop-plan-choose p-3">
+                <h2 class="fw-bold">
+                    Our subscriptions Plans
+                </h2>
+                <p class="text-muted">
+                    Choose the best plan for your needs
+                </p>
+                <!--Billing Switch Control-->
+                <div class="shop-bill-control">
+                    <span>Monthly</span>
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox"
+                          id="shopBillControl">
+                    </div>
+                    <span>Yearly</span>
+                    <span class="badge bg-success"> Save 20%</span>
+                </div>
+            </div>
+                     <!--Plan Card-->
+            <div class=" row g-4 shop-pricing-card-container">
+                <!--Card 1-->
+                <div class="col-lg-4 col-md-6">
+                    <div class="shop-pricing-card p-3">
+                        <div class="shop-pricing-content">
+                           <div>
+                             <h3>
+                            Starter Plan
+                        </h3>
+                        <p text="text-muted">
+                            A lovely way to begin a new ritual.
+                        </p>
+                        <div class="shop-pricing-area">
+                            <h2>
+                                ฿<span class="price" data-monthly="5" data-yearly="48">
+                                    500
+                            </span>
+                            </h2>
+                            <small class="period">/month <br> 250G OF COFFEE </small>
+                            <p class="shop-old-price d-none">฿8000/year</p>
+                        </div>
+                           </div>
+                           <div>
+                            <i class="bi bi-cup-hot "></i>
+                           </div>
+                        </div>
+                        <hr>
+                        <ul>
+                            <li>✔️ 250g coffee selection</li>
+                            <li>✔️ Monthly delivery</li>
+                            <li>✔️ Our roaster's basic selection</li>
+                        </ul>
+                        <button class="w-100 shop-subscribe-btn"
+                           data-plan="Basic"> Choose Plan
+                        </button>
+                    </div>
+                </div>
+
+                
+
+                <!--Card 2-->
+                <div class="col-lg-4 col-md-6">
+                    <div class="shop-pricing-card p-3 shop-popular">
+                        <span class="shop-popular-badge">Most Loved</span>
+                        <div class="shop-pricing-content">
+                            <div>
+                                <h3>
+                            Classic Plan
+                        </h3>
+                        <p text="text-muted">
+                            Your favorites, always within reach.
+                        </p>
+                        <div class="shop-pricing-area">
+                            <h2>
+                                ฿<span class="price" data-monthly="15" data-yearly="144">
+                                32
+                            </span>
+                            </h2>
+                            <small class="period">/month <br> 500G OF COFFEE</small>
+                            <p class="shop-old-price d-none">฿180/year</p>
+                        </div>
+                            </div>
+                            <div>
+                                <i class="bi bi-cup-hot "></i>  
+                            </div>
+                        </div>
+                        <hr>
+                        <ul>
+                           <li>✔️ 500g coffee selection</li>
+                           <li>✔️ Monthly delivery</li>
+                           <li>✔️ Your preferred coffee selection</li>
+                           <li>✔️ Special subscriber offers</li>
+                        </ul>
+                        <button class="w-100 shop-subscribe-btn"
+                           data-plan="Basic"> Choose Plan
+                        </button>
+                    </div>
+                </div>
+
+                <!--PCard 3-->
+                <div class="col-lg-4 col-md-6">
+                    <div class="shop-pricing-card p-3">
+                       <div class="shop-pricing-content">
+                        <div>
+                             <h3>
+                            Premium Plan
+                        </h3>
+                        <p text="text-muted">
+                            More coffee, more discovery, more magic.
+                        </p>
+                        <div class="shop-pricing-area">
+                            <h2>
+                                ฿<span class="price" data-monthly="25" data-yearly="300">
+                                250
+                            </span>
+                            </h2>
+                            <small class="period">/month <br> 1KG OF COFFEE</small>
+                            <p class="shop-old-price d-none">฿500/year</p>
+                        </div>
+                        </div>
+                        <div>
+                             <i class="bi bi-cup-hot "></i>  
+                        </div>
+                       </div>
+                        <hr>
+                        <ul>
+                            <li>✔️ 1kg coffee selection</li>
+                            <li>✔️ Monthly delivery</li>
+                            <li>✔️ Premium coffee selection</li>
+                            <li>✔️ Exclusive subscriber benefits</li>
+                        </ul>
+                        <button class="w-100 shop-subscribe-btn"
+                           data-plan="Basic"> Choose Plan
+                        </button>
+                    </div>
+                </div>
+            </div>
+            </div>
+           </section>
+    </main>
+
+     <!--Subscribe Register Section-->
+    <section class="shop-subscribe-register-card">
+            <div class="container">
+              <div class="row g-4 align-items-start">
+                  <!-- Left side : title and text-->
+                <div  class="col-lg-5 sub-content-container">
+                    <p class="subtitle">
+                        MAKE IT YOURS
+                    </p>
+                    <h2>
+                        Your coffee. Your rhythm.
+                    </h2>
+                    <p class="sub-intro">
+                        Tell us what you love and when you need it. Your selections flow straight into the demonstration registration.
+                    </p>
+                <div class="sub-badge">
+                    <p class="subtitle">
+                        Your current plan
+                    </p>
+                    <p>
+                        Classic Plan · $32/month
+                    </p>
+                </div>
+                </div>
+               <!-- Right side: Form-->
+                <div class="col-lg-7">
+                    <div class="shop-subscribe-card">
+                        <form class="row g-3 shop-form">
+                            <div class="col-sm-6">
+                                <label>
+                                    Coffee type
+                                </label>
+                                <select class="form-select shop-form-control">
+                                    <option>
+                                        Balanced &amp; chocolatey
+                                    </option>
+                                    <option>
+                                        Bright &amp; fruity
+                                    </option>
+                                    <option>
+                                        Rich &amp; bold
+                                    </option>
+                                    <option>
+                                        Roaster's surprise
+                                    </option>
+                                    <option>
+                                       Decaf, full of flavor
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="col-sm-6">
+                                <label>
+                                    Coffee quantity
+                                </label>
+                                <select class="form-select shop-form-control">
+                                    <option>
+                                        250g
+                                    </option>
+                                    <option selected>
+                                       500g
+                                    </option>
+                                    <option>
+                                        1kg
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="col-sm-6">
+                                <label>
+                                    Delivery frequency
+                                </label>
+                                <select class="form-select shop-form-control">
+                                    <option>
+                                        Weekly
+                                    </option>
+                                    <option>
+                                       Biweekly
+                                    </option>
+                                    <option selected>
+                                        Monthly 
+                                    </option>
+                                </select>
+                            </div>
+                            <div class="col-sm-6">
+                                <label>Preferred first delivery</label>
+                                <input type="date" class="form-control shop-form-control">
+                            </div>
+
+                            <div class="sub-btn col-12">
+                                <button type="button" class="w-100" data-bs-toggle="modal" data-bs-target="#subscribeModal"> 
+                                    <i class="bi bi-box me-2"></i>Subscribe Now</button>
+                            </div>
+                            <div class="sub-content col-12">
+                               <p class="text-center">Demonstration only. No payment or automatic renewal.</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+              </div>
+            </div>
+        </section>
+
+         <!-- Review Pop Up-->
+        <div class="modal fade shop-review-modal" id="subscribeModal" 
+           tabindex="-1" aria-labelledby="subscribeModalTitle">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title" id="subscribeModalTitle">Confirm your coffee ritual</h2>
+                        <p>This is a demonstration. No payment, automatic subscription or delivery will be created.</p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                      aria-label="Close"></button>
+                </div>
+                <form id="subscribeForm">
+                    <div class="modal-body">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" id="subEmail" class="form-control" placeholder="jack@email.com" required>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="shop-review-cancel"
+                         data-bs-dismiss="modal">Cancel</button>
+                         <button type="submit" class="shop-review-btn">
+                            Confirm Subscription</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        </div>
+
+    <!--Footer-->
+    <footer class="footer-container">
+    <div class="footer-upper-container">
+      <div class="footer-column footer-about">
+        <h3>Online Cafe Shop</h3>
+        <p><i class="bi bi-clock" aria-hidden="true"></i> Shop hours: 7:00am – 11:00pm</p>
+        <p><i class="bi bi-laptop" aria-hidden="true"></i> Online orders: 7:00am – 9:00pm</p>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="equipments.html">Equipments</a></li>
+          <li><a href="event.html">Events</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul class="shop-social-logos">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">
+              <i class="bi bi-facebook" aria-hidden="true"></i> Facebook</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">
+              <i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener">
+              <i class="bi bi-twitter-x" aria-hidden="true"></i> X</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <address>
+          <p><i class="bi bi-envelope" aria-hidden="true"></i>
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </p>
+          <p><i class="bi bi-telephone" aria-hidden="true"></i>
+            <a href="tel:+95781664130">+95 78166 4130</a>
+          </p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Front End Web Development. All rights reserved.</p>
+      <p class="footer-message">Built by Thin Thiri Zaw - 224619<br>
+        Strategy First International College</p>
+    </div>
+  </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <!--Customize JavaScript-->
+    <script src="js/script.js"></script>
+    <script src="js/script_sub.js"></script>
+
+    <!-- SweetAlert2 JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

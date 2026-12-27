@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Prj</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Plug in: Swiper CSS -->
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <!--Remix Icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+
+      <!-- Google Fonts -->
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lilita+One&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+
+    <!--Custom css-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--PART1: Header, Navigation, Hamburger [Common]-->
+    <header class="shop-header-container">
+    <nav class="navbar navbar-expand-lg px-3" data-bs-theme="dark">
+      <!--a) LOGO Area-->
+      <a href="index.html" class="navbar-brand fw-bold
+                shop-logo"><img src="images/logo.png" alt="">
+        Magic Shop Cafe
+      </a>
+      <!--b) hamburger and cart page-->
+      <div class="d-flex align-items-center order-lg-last ms-auto">
+        <!--b1) Shopping Cart (always visible)-->
+        <a href="cart.html" class="btn me-2 me-lg-0 ms-lg-3 text-decoration-none
+                    position-relative shop-cart-outline">
+          <i class="bi bi-basket-fill"></i>
+          <span class="d-none d-sm-inline ms-1">Cart</span>
+          <span class="position-absolute top-0 start-100
+                    translate-middle badge rounded-pill bg-danger shop-cart-badge">
+            0
+          </span>
+        </a>
+        <!--b2) Hamburger Menu Toggle (mobile: visible)-->
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarLinks" aria-controls="navbarLinks" aria-expanded="false" aria-label="Open navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <!--c) Navigation Links (normal: direct) (mobile: Dropdown)-->
+      <div class="collapse navbar-collapse py-3 px-2 px-lg-0 py-lg-0" id="navbarLinks">
+        <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="equipments.html">Equipments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="event.html">Event</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="subscription.html">Subscription</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+    <!--PART2: MAIN AREA for specific page-->
+    <main>
+        <!--HERO SWIPER SECTION-->
+        <section>
+            <div class="swiper shop-hero-swiper">
+                <div class="swiper-wrapper">
+                    <!--1:Image Swiper-->
+                    <div class="swiper-slide">
+                        <img src="images/pexels-nicky-7859464.jpg" alt="Image1">
+                        <!--Text over on Image-->
+                        <div class="slide-overlay"></div>
+                        <!--Text -->
+                        <div class="container slide-content">
+                            <span class="subtitle">
+                                Welcome To Our Cafe</span>
+                            <h1>Life happens, Coffee Understands</h1>
+                            <p>Roasted with Love</p>
+                            
+                            <a href="products.html" class="shop-btn1 btn-warning btn-lg">
+                                Start an order
+                            </a>
+                        </div>
+                    </div>
+                    <!--2:Image Swiper-->
+                    <div class="swiper-slide">
+                        <img src="images/pexels-pavel-danilyuk-6612594.jpg" alt="Image2">
+                        <!--Text over on Image-->
+                        <div class="slide-overlay"></div>
+                        <!--Text -->
+                        <div class="container slide-content">
+                            <span class="subtitle">
+                                Welcome to our Cafe </span>
+                            <h1>Coffee Brewing Equipments</h1>
+                            <p>
+                                Explore our range of brewing tools
+                                to craft your ideal cup.
+                            </p>
+                            <a href="" class="shop-btn2 btn-warning btn-lg">
+                                Shop now
+                            </a>
+
+                        </div>
+                    </div>
+                    <!--3:Image Swiper-->
+                    <div class="swiper-slide">
+                        <img src="images/pexels-sam-lion-5709530.jpg" alt="Image3">
+                        <!--Text over on Image-->
+                        <div class="slide-overlay"></div>
+                        <!--Text -->
+                        <div class="container slide-content">
+                            <span class="subtitle">
+                                Welcome To Our Cafe</span>
+                            <h1>Start Your Day With A Fresh Coffee</h1>
+                            <p>
+                               It's best to start your day with a cup of coffee.Discover the best flavours coffee you will ever have.
+                            </p>
+                            <a href="products.html" class="shop-btn2 btn-warning btn-lg">
+                                See the menu
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+                <!--pagination-->
+                <div class="swiper-pagination"></div>
+                <!--navigation-->
+                <div class="swiper-button-prev"><i class="ri-arrow-left-long-line"></i></div>
+                <div class="swiper-button-next"><i class="ri-arrow-right-long-line"></i></div>
+
+                <!--play/pause button-->
+                <button type="button" class="shop-hero-play" id="heroPlayBtn">
+                    <i class="ri-pause-line"></i>
+                </button>
+
+            </div>
+        </section>
+
+        <!--Own Section1-->
+        <section class="shop-about-section" id="about">
+                <div class="content-image-container">
+                    <img src="images/Coffee Shop.jpg" alt="coffee-shop">
+                    <div class="shop-about-badge">
+                        <p> Since 2018 </p>
+                       <p>POURING LITTLE JOYS</p>
+                    </div>
+                </div>
+                <div class="content">
+                    <span class="subtitle">
+                        "A CAFÉ WITH A LITTLE WONDER"
+                    </span>
+                    <h1>Our Story</h1>
+                     <p>Magic Shop began with a simple wish: to make specialty coffee feel less like a transaction and more like a moment.
+                        We source expressive seasonal beans, roast for sweetness and serve every cup in a space made for exhaling.
+                     </p>
+                     <div class="shop-about-buttons">
+                        <button class="shop-learn-more-btn">
+                           Learn More <i class="ri-arrow-right-up-line"></i></button>
+                       <a href="" class="shop-about-link">Meet our community</a>
+                     </div>
+               </div>
+        </section>
+
+        <!--Own Section2-->
+        <section class="shop-review-section">
+        <div class="title">
+            <div>
+                <span class="subtitle">
+                    Notes From Our Guests
+                </span>
+                <h1>
+                    Love at First Sip.
+                </h1>
+            </div>
+            <button type="button" class="shop-review-btn" data-bs-toggle="modal"
+            data-bs-target="#reviewModal">
+               <i class="ri-add-line"></i> Add Your Review
+            </button>
+        </div>
+        <div class="shop-review-card-container">
+            <!--Review1-->
+            <div class="review-card">
+                <img src="images/review1.jpg"
+                    alt="review1";>
+                <h1>Amelia Hart</h1>
+                <p class="review-date"> <i class="ri-calendar-2-line"></i>December 8,2026</p>
+               <div class="review-stars">
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+               </div>
+                <p class="feedback">
+                    “The Lavender Cloud Latte tastes as lovely as it sounds. 
+                    The whole space feels like a deep breath after a busy day.”
+                </p>
+            </div>
+
+            <!--Review2-->
+            <div class="review-card">
+                <img src="images/review2.jpg"
+                    alt="review1";>
+                <h1>Noah Bennett</h1>
+                <p class="review-date"> <i class="ri-calendar-2-line"></i>Novemeber 29,2026</p>
+               <div class="review-stars">
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+               </div>
+                <p class="feedback">
+                    “Beautiful coffee, genuinely kind people, and the coziest corner 
+                    for reading. The tasting evening was a hightlight too”
+                </p>
+            </div>
+
+            <!--Review3-->
+            <div class="review-card">
+                <img src="images/review3.jpg"
+                    alt="review1";>
+                <h1>Sofia Lin</h1>
+                <p class="review-date"> <i class="ri-calendar-2-line"></i>November 18,2026</p>
+               <div class="review-stars">
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-fill"></i>
+                <i class="ri-star-s-line"></i>
+               </div>
+                <p class="feedback">
+                    “I came for the dreamy interiors and stayed for the cold brew.
+                    You can taste the care in eery little detail.”
+                </p>
+            </div>
+        </section>
+
+        <!-- Review Pop Up-->
+        <div class="modal fade shop-review-modal" id="reviewModal" 
+           tabindex="-1" aria-labelledby="reviewModalTitle">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title" id="reveiewModalTitle">Share your coffee moment</h2>
+                        <p>Your review appears on this page and is saved on this device.</p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                      aria-label="Close"></button>
+                </div>
+                <form id="reviewForm">
+                    <div class="modal-body">
+                        <label class="form-label">Your name</label>
+                        <input type="text" placeholder="e.g. Alex Morgan"
+                           class="form-control mb-3" required>
+                        <label class="form-label">Your rating</label>
+                        <div class="review-ratings mb-3">
+                          <i class="ri-star-s-fill"></i>
+                          <i class="ri-star-s-fill"></i>
+                          <i class="ri-star-s-fill"></i>
+                          <i class="ri-star-s-fill"></i>
+                          <i class="ri-star-s-fill"></i>
+                         </div>
+                         <label class="form-label">Your review</label>
+                         <textarea class="form-control" rows="4" minlength="10"
+                         placeholder="What made your visit special?" id="reviewMessage" required></textarea>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="shop-review-cancel"
+                         data-bs-dismiss="modal">Cancel</button>
+                         <button type="submit" class="shop-review-btn"
+                         >Submit Review</button>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+        </div>
+
+        <!--Own section-->
+        <div class="shop-home-categories" id="shopHomeCategories">
+            <div class="shop-home-categories-grid">
+                <div class="shop-home-category-card large">
+                    <img src="images2/e22.jpg" alt="product1">
+                    <div class="shop-home-overlay">
+                        <span>01/COLLECTION</span>
+                        <h2>Category 1</h2>
+                        <a href="#">Explore Collection</a>
+                    </div>        
+                </div>
+                 <div class="shop-home-category-card">
+                    <img src="images/birthday.jpg" alt="product2">
+                    <div class="shop-home-overlay">
+                        <span>02/COLLECTION</span>
+                        <h2>Book an Event</h2>
+                        <a href="#">Explore Collection</a>
+                    </div>  
+                </div>
+                 <div class="shop-home-category-card">
+                    <img src="images2/e18.jpg" alt="product3">
+                    <div class="shop-home-overlay">
+                        <span>03/COLLECTION</span>
+                        <h2>Category 3</h2>
+                        <a href="#">Explore Collection</a>
+                    </div>  
+                </div>
+                 <div class="shop-home-category-card wide">
+                    <img src="images/p4.jpg" alt="product4">
+                    <div class="shop-home-overlay">
+                        <span>04/COLLECTION</span>
+                        <h2>Category 4</h2>
+                        <a href="#">Explore Collection</a>
+                    </div>  
+                </div>
+
+            </div>
+        </div>
+        <!--Own Section3-->
+        <!--Happy Hour Section-->
+        <section class="happy-hour-container">
+            <div class="header">
+                <h2>Morning Happy Hours</h2>
+                <p> For customer who order around
+                    7am to 11am will get 5% off when you show your
+                  Employee ID or Student Card.
+                </p>
+            </div>
+            <div class="image-container">
+                 <img src="images/Beginning of a good day_.jpg" alt="happyimg">
+            </div>
+          <div class="visit-us">
+            <h3>Visit Us Today</h3>
+            <p class="saving">฿20 saved</p>
+            <a href="index.html" class="shop-button">Order Now</a>
+         </div>
+        </section>
+    </main>
+
+    <!--Footer-->
+    <footer class="footer-container">
+    <div class="footer-upper-container">
+      <div class="footer-column footer-about">
+        <h3>Online Cafe Shop</h3>
+        <p><i class="bi bi-clock" aria-hidden="true"></i> Shop hours: 7:00am – 11:00pm</p>
+        <p><i class="bi bi-laptop" aria-hidden="true"></i> Online orders: 7:00am – 9:00pm</p>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="equipments.html">Equipments</a></li>
+          <li><a href="event.html">Events</a></li>
+          <li><a href="subscription.html">Subscription</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul class="shop-social-logos">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">
+              <i class="bi bi-facebook" aria-hidden="true"></i> Facebook</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">
+              <i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a></li>
+          <li><a href="https://x.com/" target="_blank" rel="noopener">
+              <i class="bi bi-twitter-x" aria-hidden="true"></i> X</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Contact Us</h3>
+        <address>
+          <p><i class="bi bi-envelope" aria-hidden="true"></i>
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </p>
+          <p><i class="bi bi-telephone" aria-hidden="true"></i>
+            <a href="tel:+95781664130">+95 78166 4130</a>
+          </p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Front End Web Development. All rights reserved.</p>
+      <p class="footer-message">Built by Thin Thiri Zaw - 224619<br>
+        Strategy First International College</p>
+    </div>
+  </footer>
+
+  <!--PART4: discount dialog box appear-->
+  <div class="shop-popup-container">
+    <div class="shop-popup">
+        <button class="shop-popup-close-btn">
+            &times;
+        </button>
+        <div class="shop-popup-image">
+            <span>10% OFF + ฿38</span>
+            <h1>฿238</h1>
+            <p>Collect Now</p>
+        </div>
+        <div class="shop-popup-content">
+            <h2>New User Voucher</h2>
+            <p>Sign up now to get exclusive offers!</p>
+            <form id="discountForm">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">GET OFFER NOW</button>
+            </form>
+            <p id="shopPopupMessage"></p>
+            <small>By entering your email address, you are opting
+                to recieve special offers from Magic Shop.Terms apply.
+            </small>
+        </div>
+    </div>
+  </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--Customize JavaScript-->
+    <script src="js/script.js"></script>
+    <!--Hero Image Swiper Control Area-->
+    <script>
+        const heroEl=document.querySelector(".shop-hero-swiper");
+        const mySwiper=new Swiper(".shop-hero-swiper",{
+            loop: true, //loop slide continuously
+            speed: 1000, //1000ms=1sec Sliding Speed 
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
+            },
+            //paginination
+            pagination:{
+                el:heroEl.querySelector(".swiper-pagination"),
+                clickable:true
+            },
+            //navigation
+            navigation:{
+                nextEl: heroEl.querySelector(".swiper-button-next"),
+                prevEl: heroEl.querySelector(".swiper-button-prev"),
+                addIcons:false
+    
+            }
+        })
+    </script>
+    
+</body>
+</html>

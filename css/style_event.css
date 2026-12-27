@@ -1,0 +1,187 @@
+.shop-event-container{
+    background-color: #FDF6E5;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    margin: 20px auto;
+}
+#shopEvents{
+    background: linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ),
+    url("../images/e1.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    color: white;
+}
+.shop-event-card-column{
+    flex: 1.2;
+}
+
+.shop-event-form-column{
+    flex:1;
+    background:rgb(52, 132, 236);
+}
+.shop-event-card{
+    background: #FFF8E8;
+    border: 2px solid #3B0D12;
+    border-radius: 15px;
+    padding: 20px;
+    margin:0 20px 20px 20px; /* top , right, bottom, left */
+    cursor: pointer;
+    transition: all 0.2 ease;
+}
+.shop-event-card-img{
+    display:block;
+    width:100%;
+    height: auto;
+    object-fit:contain;
+    border-radius:8px;
+    margin-bottom:12px;
+}
+.shop-event-card:hover{
+     border: 2px solid green;
+    box-shadow: 0 5px 10px rgba(235, 37, 70, 0.5);
+    cursor: pointer;
+    transform: translateY(-15px);
+}
+.shop-event-card:hover .shop-event-card-title{
+    color:red;
+}
+.shop-event-title{
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 6px;
+    text-align: center;
+}
+.shop-event-subtitle{
+    font-size: 14px;
+    color:black;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.shop-event-card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+.shop-event-card-badge{
+   color:#3B0D12;
+   font-size: 15px;
+   font-weight: 700;
+   padding: 4px 10px;
+   border-radius: 20px;
+   border: 1px solid navy;
+   text-transform: uppercase;
+}
+.shop-event-card-title{
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 6px;
+}
+.shop-event-card-desc{
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+.shop-event-card-meta{
+    display: flex;
+    gap:20px;
+    font-size:15px;
+    font-weight: 500;
+    color: black;
+}
+.shop-event-card-meta i{
+    color:blue;
+    margin-right: 5px;
+}
+.shop-event-card-badge.selected{
+    background-color: rgb(122, 122, 135);
+    color:white;
+}
+.shop-event-register-card{
+    background: rgb(231, 231, 238);
+    border-radius: 16px;
+    padding: 32px;
+    position: sticky;
+    top:20px;
+}
+.register-header h1{
+    font-size: 22px;
+    color:blue;
+    margin-bottom: 4px;
+}
+.register-header p{
+    font-size: 13px;
+    color:brown;
+    margin-bottom: 20px;
+}
+.form-group{
+    margin-bottom: 18px;
+}
+.form-group label{
+    font-size: 13px;
+    color: blue;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+.form-input-wrapper input,.form-input-wrapper select{
+    width: 100%;
+    border: 2px solid navy;
+    font-size: 14px;
+    color:black;
+    padding: 11px 14px 11px 40px;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+.form-input-wrapper input:focus,.form-input-wrapper select:focus{
+    border-color: green;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.5);
+}
+.form-group.error input{
+    border-color: red;
+    /* background-color:yellow; */
+}
+.form-group.success input{
+    border-color: green;
+    /* background-color:lightgreen; */
+}
+.error-message{
+    color:red;
+    font-size: 12px;
+    margin-top: 4px;
+    display: none;
+}
+.shop-event-submit{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    padding: 18px 28px;
+    border: none;
+
+    color: white;
+    background-color: #000000;
+    font-family:Arial, Helvetica, sans-serif;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease , transform 0.12s ease;
+
+    
+}
+.shop-event-submit:hover{
+    color:#d7d3c7;
+    background-color: rgb(103, 103, 100);
+    transform: translateY(-15px);
+}
+@media (max-width:800px){
+    .shop-event-container{
+        flex-direction: column;
+    }
+}
