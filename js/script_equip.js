@@ -3,7 +3,7 @@ const products=[
     {
         id:1,
         name: "Coffee Knock Box",
-        category:"Coffee Accessories",
+        category:"Mugs",
         price: 380,
         desc:"Shock-Proof Espresso Knock Box,Suitable for Barista Coffee Grinding",
         tooltip:"2 IN 1 coffee bean spoon",
@@ -59,7 +59,7 @@ function processFilter(){
 }
 function prepareCategoryContainer(){
     const cat=["All"];
-    for (p of products){
+    for (p of equipments){
         if (!cat.includes(p.category)){
             cat.push(p.category);
         }
@@ -91,6 +91,10 @@ function prepareProductContainer(items){
         cardEle.className="shop-product-card";
         cardEle.setAttribute("data-aos","fade-up");
         cardEle.innerHTML=`
+        <button class="shop-btn-wishlist" aria-label="Add ${p.name} to wishlist" onclick="this.classList.toggle('active')">
+           <i class="ri-heart-3-line" aria-hidden="true"></i>
+           <i class="ri-heart-3-fill"></i>
+        </button>
           <div class="shop-product-image-container"
              data-aos="fade-up"
              data-aos-delay="500">
@@ -115,7 +119,7 @@ function prepareProductContainer(items){
                   </div>
                   <button class="shop-btn-cart"
                     onclick="addToCart(${p.id})">
-                     Add to Cart 
+                     <i class="ri-shopping-bag-3-line me-2"></i>Add to Cart 
                   </button>
               </div>
         </div>
@@ -129,7 +133,7 @@ function prepareProductContainer(items){
 }
 let shopCartItems=[]; 
 function addToCart(pid){
-    const selectProd=products.find(p=> p.id ===pid);
+    const selectProd=equipments.find(p=> p.id ===pid);
 
     const localItemsInCartStr=localStorage.getItem("magicshop_cart");
     if (localItemsInCartStr){
